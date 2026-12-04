@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b13">
+  <title>رحلة إلى أعماق الأرض | GeoTunnel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="الرئيسية">
+      <span class="brand-icon">◈</span>
+      <span>GEOTUNNEL</span>
+    </a>
+    <div class="topbar-label">رحلة تعليمية في أعماق الأرض</div>
+    <div class="stage-counter" id="stageCounter">01 / 06</div>
+  </header>
+
+  <main>
+    <section class="journey-shell">
+
+      <aside class="side-panel">
+        <p class="eyebrow">مسار الاستكشاف</p>
+        <h2>محطات الرحلة</h2>
+
+        <nav class="stage-nav" aria-label="مراحل الرحلة">
+          <button class="stage-link active" data-stage="0">
+            <span class="nav-number">01</span>
+            <span><strong>بوابة الأرض</strong><small>بداية الرحلة</small></span>
+          </button>
+          <button class="stage-link" data-stage="1">
+            <span class="nav-number">02</span>
+            <span><strong>الصخور النارية</strong><small>عالم الحمم</small></span>
+          </button>
+          <button class="stage-link" data-stage="2">
+            <span class="nav-number">03</span>
+            <span><strong>الصخور الرسوبية</strong><small>طبقات الزمن</small></span>
+          </button>
+          <button class="stage-link" data-stage="3">
+            <span class="nav-number">04</span>
+            <span><strong>الصخور المتحولة</strong><small>قوة الحرارة والضغط</small></span>
+          </button>
+          <button class="stage-link" data-stage="4">
+            <span class="nav-number">05</span>
+            <span><strong>عالم الأنفاق</strong><small>داخل باطن الأرض</small></span>
+          </button>
+          <button class="stage-link" data-stage="5">
+            <span class="nav-number">06</span>
+            <span><strong>اختبر معلوماتك</strong><small>التحدي النهائي</small></span>
+          </button>
+        </nav>
+
+        <div class="side-note">
+          <span class="pulse-dot"></span>
+          <span>أنت الآن في رحلة الاستكشاف</span>
+        </div>
+      </aside>
+
+      <section class="experience">
+        <div class="scene" id="scene" data-theme="intro">
+          <div class="scene-stars"></div>
+          <div class="tunnel tunnel-back"></div>
+          <div class="tunnel tunnel-middle"></div>
+          <div class="tunnel tunnel-front"></div>
+
+          <div class="rock rock-one"></div>
+          <div class="rock rock-two"></div>
+          <div class="rock rock-three"></div>
+
+          <div class="scene-label" id="sceneLabel">بوابة الاستكشاف</div>
+          <div class="scene-object" id="sceneObject">
+            <span id="sceneEmoji">🌎</span>
+          </div>
+          <div class="scene-caption" id="sceneCaption">
+            <span class="caption-line"></span>
+            <span id="captionText">استعد لاكتشاف أسرار الأرض</span>
+            <span class="caption-line"></span>
+          </div>
+          <div class="scene-hint" id="sceneHint">اضغط على زر الدخول لبدء الرحلة</div>
+        </div>
+
+        <article class="content-panel">
+          <div class="content-heading">
+            <div>
+              <p class="eyebrow" id="sectionEyebrow">المرحلة الأولى · البداية</p>
+              <h1 id="sectionTitle">مرحباً بك في أعماق الأرض</h1>
+            </div>
+            <div class="section-symbol" id="sectionSymbol">🌎</div>
+          </div>
+
+          <p class="section-description" id="sectionDescription">
+            رحلة تفاعلية لاستكشاف الصخور والأنفاق، والتعرف على أسرار تكوّنها وأهميتها.
+          </p>
+
+<div class="stage-actions" id="stageActions">
+  <button class="action-button info-action" id="moreInfoBtn">
+    📖 معلومات أكثر
+  </button>
+  <button class="action-button gallery-action" id="galleryBtn">
+    🖼️ معرض الصور
+  </button>
+</div>
+
+
+          <div class="info-grid" id="infoGrid">
+            <div class="info-card">
+              <span>01</span>
+              <h3>اكتشف</h3>
+              <p>تعرف على أنواع الصخور وكيف تتشكل.</p>
+            </div>
+            <div class="info-card">
+              <span>02</span>
+              <h3>استكشف</h3>
+              <p>ادخل إلى عالم الأنفاق واستخداماتها.</p>
+            </div>
+            <div class="info-card">
+              <span>03</span>
+              <h3>تعلّم</h3>
+              <p>انتقل بين المراحل بطريقة تفاعلية.</p>
+            </div>
+          </div>
+
+          <div class="facts" id="facts">
+            <div class="fact">
+              <span class="fact-icon">🧭</span>
+              <div><strong>رحلة علمية</strong><small>معلومات مبسطة ومنظمة</small></div>
+            </div>
+            <div class="fact">
+              <span class="fact-icon">✨</span>
+              <div><strong>تجربة تفاعلية</strong><small>اكتشف مرحلة بعد أخرى</small></div>
+            </div>
+          </div>
+
+          <div class="navigation">
+            <button class="nav-button secondary" id="prevBtn" disabled>→ السابق</button>
+            <span class="navigation-tip" id="navigationTip">ابدأ رحلتك الآن</span>
+            <button class="nav-button primary" id="nextBtn">ابدأ الرحلة ←</button>
+          </div>
+        </article>
+
+      </section>
+    </section>
+  </main>
+
+<div class="resource-overlay" id="resourceOverlay">
+  <div class="resource-modal">
+    <button class="resource-close" id="resourceClose">✕</button>
+    <p class="eyebrow" id="resourceEyebrow">اكتشف المزيد</p>
+    <h2 id="resourceTitle">معلومات إضافية</h2>
+    <div id="resourceBody"></div>
+  </div>
+</div>
+
+  <footer>
+    <span>GEOTUNNEL</span>
+    <span>رحلة بين العلم والخيال</span>
+    <span>© 2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
